@@ -1,7 +1,10 @@
 import {createClient} from '@supabase/supabase-js'
 
 const bucket = 'main-bucket'
-
+// from supabase
+console.log('#####################supabase')
+console.log(process.env.SUPABASE_URL )
+console.log(process.env.SUPABASE_KEY )
 export const supabase = createClient(
   process.env.SUPABASE_URL as string,
   process.env.SUPABASE_KEY as string
